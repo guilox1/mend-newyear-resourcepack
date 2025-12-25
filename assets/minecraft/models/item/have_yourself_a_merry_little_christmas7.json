@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "item/have_yourself_a_merry_little_christmas7"
+  }
+}

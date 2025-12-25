@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "item/santa_claus_is_coming_to_town0"
+  }
+}

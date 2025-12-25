@@ -1,0 +1,68 @@
+{
+  "model": {
+    "type": "select",
+    "property": "custom_model_data",
+    "fallback": {
+      "type": "model",
+      "model": "item/music_disc_13"
+    },
+    "cases": [
+      {
+        "when": "santa_claus_is_coming_to_town0",
+        "model": {
+          "type": "model",
+          "model": "item/santa_claus_is_coming_to_town0"
+        }
+      },
+      {
+        "when": "the_christmas_song1",
+        "model": {
+          "type": "model",
+          "model": "item/the_christmas_song1"
+        }
+      },
+      {
+        "when": "let_it_snow__let_it_snow__let_it_snow_2",
+        "model": {
+          "type": "model",
+          "model": "item/let_it_snow__let_it_snow__let_it_snow_2"
+        }
+      },
+      {
+        "when": "baby__its_cold_outside3",
+        "model": {
+          "type": "model",
+          "model": "item/baby__its_cold_outside3"
+        }
+      },
+      {
+        "when": "white_christmas4",
+        "model": {
+          "type": "model",
+          "model": "item/white_christmas4"
+        }
+      },
+      {
+        "when": "happy_holiday5",
+        "model": {
+          "type": "model",
+          "model": "item/happy_holiday5"
+        }
+      },
+      {
+        "when": "its_the_most_wonderful_time_of_the_year6",
+        "model": {
+          "type": "model",
+          "model": "item/its_the_most_wonderful_time_of_the_year6"
+        }
+      },
+      {
+        "when": "have_yourself_a_merry_little_christmas7",
+        "model": {
+          "type": "model",
+          "model": "item/have_yourself_a_merry_little_christmas7"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "item/let_it_snow__let_it_snow__let_it_snow_2"
+  }
+}

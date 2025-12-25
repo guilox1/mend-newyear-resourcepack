@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "item/its_the_most_wonderful_time_of_the_year6"
+  }
+}

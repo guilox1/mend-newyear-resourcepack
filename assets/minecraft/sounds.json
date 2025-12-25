@@ -1,0 +1,66 @@
+{
+  "music_disc.santa_claus_is_coming_to_town0": {
+    "sounds": [
+      {
+        "name": "records/music_disc_santa_claus_is_coming_to_town0",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.the_christmas_song1": {
+    "sounds": [
+      {
+        "name": "records/music_disc_the_christmas_song1",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.let_it_snow__let_it_snow__let_it_snow_2": {
+    "sounds": [
+      {
+        "name": "records/music_disc_let_it_snow__let_it_snow__let_it_snow_2",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.baby__its_cold_outside3": {
+    "sounds": [
+      {
+        "name": "records/music_disc_baby__its_cold_outside3",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.white_christmas4": {
+    "sounds": [
+      {
+        "name": "records/music_disc_white_christmas4",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.happy_holiday5": {
+    "sounds": [
+      {
+        "name": "records/music_disc_happy_holiday5",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.its_the_most_wonderful_time_of_the_year6": {
+    "sounds": [
+      {
+        "name": "records/music_disc_its_the_most_wonderful_time_of_the_year6",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.have_yourself_a_merry_little_christmas7": {
+    "sounds": [
+      {
+        "name": "records/music_disc_have_yourself_a_merry_little_christmas7",
+        "stream": true
+      }
+    ]
+  }
+}
